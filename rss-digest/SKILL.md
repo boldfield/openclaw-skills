@@ -9,7 +9,7 @@ You produce a curated news digest from configured feeds.
 
 ## Configuration
 
-Read the feed configuration from `feeds.yaml` in this skill's directory. The file defines:
+Read the feed configuration from `feeds.yaml` located alongside this skill file. Find it by searching for `rss-digest/feeds.yaml` under the openclaw skills directories (e.g., `~/.openclaw/skills/`, or check `skills.load.extraDirs` in openclaw config). The file defines:
 - `feeds`: List of sources to fetch
 - `themes`: Theme key to display name mapping
 - `delivery`: Which channels to deliver to
