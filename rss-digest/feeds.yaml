@@ -1,0 +1,38 @@
+feeds:
+  # RSS feed (default type)
+  # - url: https://example.com/feed.xml
+  #   theme: tech
+  #
+  # Web scrape (blog without RSS)
+  # - url: https://blog.example.com/posts
+  #   type: web
+  #   theme: tech
+  #   selector: "article h2 a"  # optional CSS selector hint
+  #
+  # GitHub releases
+  # - url: https://github.com/org/project
+  #   type: github
+  #   theme: tools
+  #
+  # Manual URL list
+  # - url: https://interesting-post.com/article
+  #   type: manual
+  #   theme: security
+  #   name: Interesting Blog  # optional display name
+
+themes:
+  # theme-key: "Display Name"
+  # tech: "Technology & Software"
+  # security: "Security & Privacy"
+
+delivery:
+  email:
+    to: brian@oldfield.io
+  slack:
+    enabled: true
+  github:
+    enabled: false
+    repo: boldfield/digests
+
+schedule: "0 8,18 * * *"
+timezone: America/Los_Angeles
